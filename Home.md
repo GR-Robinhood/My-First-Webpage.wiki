@@ -1,7 +1,7 @@
-<!DOCTYPE html>
-<html>
-<head> <title> what </title> </head>
 
-<body> <p> im excited </p>
+<html>
+<head> </head>
+
+<body> <p><marquee> im excited</marquee> </p>
 </body>
 </html>
